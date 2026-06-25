@@ -1,0 +1,13 @@
+name = "verify-mail"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "email-codes"
+database_id = "c996a881-2cec-41e6-bc40-de5041b614c4"
+
+[ai]
+binding = "AI"
